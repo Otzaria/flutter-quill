@@ -10,6 +10,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Read-only editors no longer accept formatting, link, undo/redo, or list-indentation keyboard shortcuts. Selection, navigation, and copying remain available.
+
 ### Added
 
 - Added `QuillEditorConfig.cursorWidth` to configure the caret width in logical pixels. The default remains `2.0`.
